@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 3 - PUCE Banco</title>
+</head>
+
+<body>
+    <h1>Laboratorio 3 - PUCE Banco</h1>
+    <p>Bienvenido al laboratorio 3 del curso de Desarrollo de Aplicaciones Web. En este laboratorio, implementaremos una
+        aplicación web para un banco ficticio llamado PUCE Banco.</p>
+    <h2>Nombre del estudiante: Pablo Puentes</h2>
+
+    <form action="#" method="post">
+
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Nombre Del cliente" required />
+        <br>
+        <br>
+        <form action="#" method="post"></form>
+        <label for="apellidoPaterno">Apellido Paterno:</label>
+        <input id="apellidoPaterno" name="apellidoPaterno" type="text" placeholder="Apellido paterno del cliente"
+            required />
+        <br>
+        <br>
+        <form action="#" method="post"></form>
+        <label for="apellidoMaterno">Apellido Materno:</label>
+        <input id="apellidoMaterno" name="apellidoMaterno" type="text" placeholder="Apellido materno del cliente"
+            required />
+        <br>
+        <br>
+        <form action="#" method="post"></form>
+        <label for="cedula">Número de cédula:</label>
+        <input id="cedula" name="cedula" type="text" placeholder="Número de cédula del cliente" required />
+        <form action="#" method="post"></form>
+        <br>
+        <br>
+        <label for="motivo">Motivo de apertura de cuenta:</label><br />
+        <textarea id="motivo" name="motivo" rows="4" cols="40" placeholder="Motivo de apertura de cuenta del cliente"
+            required></textarea>
+        <br>
+        <br>
+
+
+        <label for="tipoCuenta">Tipo de cuenta:</label>
+        <select id="tipoCuenta" name="tipoCuenta" required>
+            <option value="">-- Selecciona una opción --</option>
+            <option value="Ahorros">Ahorros</option>
+            <option value="Corriente">Corriente</option>
+        </select>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Dirección de domicilio</legend>
+            <label for="calle">Calle:</label>
+            <input id="calle" name="calle" type="text" placeholder="Calle del domicilio del cliente" required />
+            <br /><br />
+
+            <label for="numero">Número:</label>
+            <input id="numero" name="numero" type="text" placeholder="Número del domicilio del cliente" required />
+            <br /><br />
+
+            <label for="interseccion">Intersección:</label>
+            <input id="interseccion" name="interseccion" type="text"
+                placeholder="Intersección del domicilio del cliente" required />
+        </fieldset>
+
+        <br>
+        <br>
+
+        <label for="foto">Cargar foto:</label>
+        <input id="foto" name="foto" type="file" accept="image/*" />
+
+        <br>
+        <button type="submit">Confirmar</button>
+
+
+
+
+
+    </form>
+
+</body>
+
+</html>
